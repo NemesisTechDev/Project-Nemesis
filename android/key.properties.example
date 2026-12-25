@@ -1,0 +1,6 @@
+# Copy to key.properties (same folder), fill in, and NEVER commit it.
+storePassword=YOUR_KEYSTORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+# Forward slashes, even on Windows:
+storeFile=C:/Users/YOU/keys/upload-keystore.jks

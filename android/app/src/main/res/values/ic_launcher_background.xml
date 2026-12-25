@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep black adaptive-icon background, matching the app's splash
+         screen and overall dark theme. The gold "Nemesis" mark
+         (mipmap/ic_launcher_foreground) sits on top of this. -->
+    <color name="ic_launcher_background">#000000</color>
+</resources>
